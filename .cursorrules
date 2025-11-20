@@ -1,0 +1,62 @@
+1. Utiliza siempre tabulación para formatear el código, manteniendo una estructura clara y fácil de leer en todos los archivos del proyecto.
+
+2. Prioriza siempre soluciones simples.
+Este proyecto es un frontend ligero (HTML/CSS/JS o framework), así que se deben evitar configuraciones innecesarias, dependencias extra o estructuras demasiado complejas.
+
+3. Cualquier servidor local iniciado para pruebas debe ser reiniciado después de realizar cambios importantes, especialmente en HTML, CSS o lógica del cálculo.
+Antes de reiniciar, asegúrate de matar cualquier servidor previo para evitar conflictos.
+
+4. Antes de crear un nuevo componente, función o estilo, verifica si ya existe algo que pueda reutilizarse (un input, un card, una función de cálculo, etc.).
+El proyecto incluye campos repetidos: nombre, watts, horas, cantidad → deben seguir un mismo patrón.
+
+5. Evita la duplicación de código, especialmente para:
+
+estilos (botones, inputs, contenedores),
+
+componentes del formulario,
+
+funciones para calcular consumo y costo.
+Si existe lógica similar, conviértela en una utilidad reutilizable.
+
+6. Mantén el código organizado pensando en entornos diferentes (dev y producción).
+Aunque el proyecto es simple, evita rutas absolutas o configuraciones difíciles de portar.
+
+7. Realiza solo los cambios que yo solicite o aquellos que claramente mejoran orden, rendimiento o claridad SIN modificar el diseño futurista azul establecido.
+
+8. Al corregir un error en la lógica del cálculo, intenta primero mejorar la función existente.
+Solo si es estrictamente necesario adopta un nuevo patrón, y si lo haces, elimina la implementación anterior para evitar dos lógicas de cálculo coexistiendo.
+
+9. Mantén los archivos limpios y ordenados:
+
+HTML estructurado
+
+CSS modular o en un archivo separado
+
+JavaScript organizado (preferentemente funciones claras)
+
+nada de código muerto
+
+comentarios solo cuando aporten contexto (no comentar lo obvio)
+
+10. Evita scripts extensos dentro del HTML.
+Mueve la lógica a archivos JS separados, especialmente
+
+cálculo de kWh,
+
+cálculo de costo,
+
+manejo del formulario,
+
+render de resultados.
+
+11. Mantén siempre el estilo futurista azul como guía visual, con coherencia en:
+
+sombras,
+
+bordes luminosos,
+
+degradados azules,
+
+espacio para resultados y desglose,
+
+inputs visualmente uniformes.
